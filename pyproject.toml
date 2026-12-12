@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ghost-chars"
+version = "0.1.0"
+description = "Find invisible and look-alike Unicode hiding in source code"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+
+[project.scripts]
+ghost-chars = "ghost_chars.cli:main"
+
+[tool.setuptools]
+packages = ["ghost_chars"]
